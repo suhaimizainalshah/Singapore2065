@@ -66,4 +66,5 @@ build.py        builds both; --check fails if they are out of date; --mode pages
 Built on the engine of the **Pakistan 2047** randomiser (spin, selfie, forehead card, share). Pictures generated with Leonardo.ai from the prompts in [documentation/IMAGES.md](documentation/IMAGES.md). Facts: Singapore Population in Brief 2026, PUB, Third National Climate Change Study (V3); see the sources file.
 
 ## Licence
-Not chosen yet. See [documentation/LICENSING.md](documentation/LICENSING.md) before making this repository public.
+- **Code:** MIT — see [LICENSE](LICENSE).
+- **Scenario text and pictures:** not yet decided — see [documentation/LICENSING.md](documentation/LICENSING.md).
